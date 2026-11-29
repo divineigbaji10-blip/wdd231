@@ -73,7 +73,7 @@ if(menuButton && navMenu) {
             menuButton.setAttribute('aria-label', 'Open menu');
         }
 
-    })
+    });
 }
 
 getMembers();

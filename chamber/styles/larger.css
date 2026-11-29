@@ -1,4 +1,4 @@
-@media screen and (min-width: 768px){
+@media screen and (min-width: 1025px){
     header{
         padding: 1rem 2rem;
     }
@@ -43,6 +43,14 @@
     .join-layout{
         grid-template-columns: 3fr 2fr;
         align-items: start;
+    }
+    .discover-grid{
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas: 
+            "card1 card1 card2 card3"
+            "card4 card5 card6 card6"
+            "card7 card7 card8 card8"
+        ;
     }
     footer{
         flex-direction: row;
