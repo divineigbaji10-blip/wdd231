@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naija Kitchen | Home</title>
+    <meta name="description" content="Explore Nigerian food region by region, discover traditional dishes, their ingredients and how each part of Nigeria shapes what is on the plate.">
+    <meta name="author" content="Igbaji Divine">
+    <meta property="og:site_name" content="Naija Kitchen">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Naija Kitchen | Home">
+    <meta property="og:description" content="Explore Nigerian food region by region, discover traditional dishes, their ingredients, and how each part of Nigeria shapes what is on the plate.">
+    <meta property="og:url" content="https://divineigbaji10-blip.github.io/wdd231/final/index.html">
+    <meta property="og:image" content="https://divineigbaji10-blip.github.io/wdd231/final/images/jollof-rice.webp">
+    <meta property="og:image:alt" content="A plate of jollof rice">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon-final.ico">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/menu.js"></script>
+    <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="site-name">Naija Kitchen</a>
+        <button id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="submit.html">Submit</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Discover Nigerian Food by Region</h1>
+                <p>Browse traditional dishes from the Southwest, Southeast, North, and South-South, and save the ones you want to try.</p>
+                <a href="dishes.html" class="button">Explore Dishes</a>
+            </div>
+            <img src="images/jollof-rice.webp" alt="A plate of jollof rice" width="400" height="300">
+        </section>
+        <section class="intro">
+            <h2>How Region Shapes Food</h2>
+            <p>Nigerian food changes from one region to the next. Explore how the Southwest, Southeast, North, and South-South each bring their own ingredients and cooking styles.</p>
+        </section>
+        <section class="featured">
+            <h2>Featured Dishes</h2>
+            <div id="featured-list"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Naija Kitchen | Igbaji Divine</p>
+        <p><a href="attributions.html">Attributions</a> | <a href="#">Video</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+@media (min-width: 768px) {
+    #menu-button{
+        display: none;
+    }
+    #site-nav{
+        display: block;
+        width: auto;
+    }
+    #site-nav ul{
+        display: flex;
+        gap: 8px;
+        margin: 0;
+    }
+    .hero{
+        grid-template-columns: 1fr 1fr;
+    }
+}

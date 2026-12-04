@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "name": "Amala and Ewedu",
+        "region": "Southwest (Yoruba)",
+        "category": "Swallow",
+        "prepTime": "45 min",
+        "ingredients": ["yam flour (elubo)", "jute leaves (ewedu)", "locust beans (iru)", "tomato and pepper stew", "salt"],
+        "description": "A smooth, dark swallow made from yam flour, served with a slimy green leaf soup and stew.",
+        "image": "amala-ewedu.webp"
+    },
+    {
+        "id": 2,
+        "name": "Jollof Rice",
+        "region": "Nationwide",
+        "category": "Rice",
+        "prepTime": "60 min",
+        "ingredients": ["rice", "tomatoes", "red peppers", "onions", "vegetable oil", "thyme", "curry powder"],
+        "description": "A one-pot rice dish cooked in a rich, spicy tomato sauce, and a favorite at every Nigerian party.",
+        "image": "jollof-rice.webp"
+    },
+    {
+        "id": 3,
+        "name": "Ofada Rice and Stew",
+        "region": "Southwest (Yoruba)",
+        "category": "Rice",
+        "prepTime": "60 min",
+        "ingredients": ["ofada rice", "green bell peppers", "scotch bonnet peppers", "onions", "palm oil", "locust beans (iru)", "assorted meat"],
+        "description": "Locally grown unpolished rice served with a spicy green pepper stew cooked inpalm oil, often eaten wrapped in leaves.",
+        "image": "ofada-rice.webp"
+    },
+    {
+        "id": 4,
+        "name": "Akara",
+        "region": "Southwest (Yoruba)",
+        "category": "Snack",
+        "prepTime": "30 min",
+        "ingredients": ["peeled beans", "onions", "salt", "scotch bonnet peppers", "vegetable oil"],
+        "description": "Deep-fried fritters made from blended peeled beans, crispy outside and soft inside, often eaten at breakfast with pap or bread.",
+        "image": "akara.webp"
+    },
+    {
+        "id": 5,
+        "name": "Abacha (African Salad)",
+        "region": "Southeast (Igbo)",
+        "category": "Snack",
+        "prepTime": "40 min",
+        "ingredients": ["shredded cassava (abacha)", "palm oil", "edible potash (akanwu)", "oil bean (ugba)", "utazi leaves", "crayfish", "onions"],
+        "description": "Shredded cassava tossed in a palm oil sauce with ugba, utazi leaves and crayfish, served cold as a snack or side.",
+        "image": "abacha.webp"
+    },
+    {
+        "id": 6,
+        "name": "Oha Soup",
+        "region": "Southeast (Igbo)",
+        "category": "Soup",
+        "prepTime": "75 min",
+        "ingredients": ["oha leaves", "cocoyam", "palm oil", "onions", "assorted meat", "stockfish", "crayfish", "ogiri", "pepper"],
+        "description": "A rich Igbo soup made with oha leaves and thickened with cocoyam, usually served with pounded yam or fufu.",
+        "image": "oha-soup.webp"
+    },
+    {
+        "id": 7,
+        "name": "Nkwobi",
+        "region": "Southeast (Igbo)",
+        "category": "Snack",
+        "prepTime": "120 min",
+        "ingredients": ["cow foot", "palm oil", "edible potash (akanwu)", "utazi leaves", "onions", "crayfish", "pepper"],
+        "description": "Tender cow foot served in a thick, spicy palm oil sauce, a popular dish at Igbo gatherings and bars.",
+        "image": "nkwobi.webp"
+    },
+    {
+        "id": 8,
+        "name": "Suya",
+        "region": "North (Hausa)",
+        "category": "Snack",
+        "prepTime": "45 min",
+        "ingredients": ["thinly sliced beef", "ground peanuts (kuli-kuli)", "ginger", "paprika", "cayenne pepper", "onion powder", "vegetable oil"],
+        "description": "Thinly sliced beef coated in a spicy peanut rub called yaji and grilled over an open flame, served with sliced onions and tomatoes.",
+        "image": "suya.webp"
+    },
+    {
+        "id": 9,
+        "name": "Masa",
+        "region": "North (Hausa)",
+        "category": "Snack",
+        "prepTime": "45 min + fermenting",
+        "ingredients": ["rice", "cooked rice", "yeast", "sugar", "salt", "vegetable oil"],
+        "description": "Soft, slightly sour rice cakes made from fermented rice batter and fried in a special pan, often eaten with spicy suya pepper or a vegetable soup.",
+        "image": "masa.webp"
+    },
+    {
+        "id": 10,
+        "name": "Kunu",
+        "region": "North (Hausa)",
+        "category": "Drink",
+        "prepTime": "45 min + soaking",
+        "ingredients": ["millet", "ginger", "cloves", "sweet potato", "sugar"],
+        "description": "A refreshing, lightly spiced drink made from millet, served cold and popular across northern Nigeria.",
+        "image": "kunu.webp"
+    },
+    {
+        "id": 11,
+        "name": "Edikang Ikong",
+        "region": "South-South (Efik)",
+        "category": "Soup",
+        "prepTime": "90 min",
+        "ingredients": ["fluted pumpkin leaves (ugu)", "waterleaf", "palm oil", "assorted meat", "stockfish", "periwinkle", "crayfish", "pepper"],
+        "description": "A thick vegetable soup from the Efik people, made with plenty of ugu and waterleaf, and rich with meat and fish.",
+        "image": "edikang-ikong.webp"
+    },
+    {
+        "id": 12,
+        "name": "Afang Soup",
+        "region": "South-South (Efik)",
+        "category": "Soup",
+        "prepTime": "90 min",
+        "ingredients": ["afang leaves", "waterleaf", "palm oil", "assorted meat", "stockfish", "periwinkle", "crayfish", "pepper"],
+        "description": "A hearty soup from the Efik and Ibibio people, made with shredded afang leaves and waterleaf and usually eaten with garri, fufu or pounded yam.",
+        "image": "afang-soup.webp"
+    },
+    {
+        "id": 13,
+        "name": "Banga Soup",
+        "region": "South-South (Urhobo)",
+        "category": "Soup",
+        "prepTime": "75 min",
+        "ingredients": ["palm fruit extract", "banga spices", "fresh fish or meat", "crayfish", "onions", "scent leaves", "pepper"],
+        "description": "A fragrant soup made from the juice of palm fruits, a specialty of the Urhobo people, traditionally served with starch.",
+        "image": "banga-soup.webp"
+    },
+    {
+        "id": 14,
+        "name": "Egusi Soup",
+        "region": "Nationwide",
+        "category": "Soup",
+        "prepTime": "60 min",
+        "ingredients": ["ground melon seeds (egusi)", "palm oil", "leafy vegetables", "assorted meat", "stockfish", "crayfish", "onions", "locust beans (iru)", "pepper"],
+        "description": "A thick savory soup made from ground melon seeds and leafy greens, eaten across Nigeria with pounded yam, eba, or fufu.",
+        "image": "egusi-soup.webp"
+    },
+    {
+        "id": 15,
+        "name": "Moi Moi",
+        "region": "Nationwide",
+        "category": "Snack",
+        "prepTime": "60 min",
+        "ingredients": ["peeled beans", "red bell peppers", "scotch bonnet peppers", "onions", "vegetable oil", "crayfish", "boiled eggs"],
+        "description": "A steamed pudding made from blended peeled beans and peppers, popular at parties and often served alongside jollof rice or pap.",
+        "image": "moi-moi.webp"
+    }
+]

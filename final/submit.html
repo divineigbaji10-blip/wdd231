@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naija Kitchen | Suggest a Dish</title>
+    <meta name="description" content="Suggest a Nigerian dish for Naija Kitchen by sending us its name, region, category, ingredients, and a short description.">
+    <meta name="author" content="Igbaji Divine">
+    <meta property="og:site_name" content="Naija Kitchen">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Naija Kitchen | Submit">
+    <meta property="og:description" content="Explore Nigerian food region by region, discover traditional dishes, their ingredients, and how each part of Nigeria shapes what is on the plate.">
+    <meta property="og:url" content="https://divineigbaji10-blip.github.io/wdd231/final/submit.html">
+    <meta property="og:image" content="https://divineigbaji10-blip.github.io/wdd231/final/images/jollof-rice.webp">
+    <meta property="og:image:alt" content="A plate of jollof rice">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon-final.ico">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/menu.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="site-name">Naija Kitchen</a>
+        <button id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="submit.html" aria-current="page">Submit</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Suggest a Dish</h1>
+        <p>Is there a Migerian Dish you would like to see on Naija Kitchen? Tell us about it below.</p>
+        <form action="thanks.html" method="get">
+            <div class="form-field">
+                <label for="dish-name">Dish name</label>
+                <input type="text" id="dish-name" name="dishName" required>
+            </div>
+            <div class="form-field">
+                <label for="region">Region</label>
+                <select name="region" id="region" required>
+                    <option value="">Choose a region</option>
+                    <option value="Southwest">Southwest</option>
+                    <option value="Southeast">Southeast</option>
+                    <option value="North">North</option>
+                    <option value="South-South">South-South</option>
+                    <option value="Nationwide">Nationwide</option>
+                </select>
+            </div>
+            <div class="form-field">
+                <label for="category">Category</label>
+                <select name="category" id="category" required>
+                    <option value="">Choose a category</option>
+                    <option value="Soup">Soup</option>
+                    <option value="Rice">Rice</option>
+                    <option value="Swallow">Swallow</option>
+                    <option value="Snack">Snack</option>
+                    <option value="Drink">Drink</option>
+                </select>
+            </div>
+            <div class="form-field">
+                <label for="ingredients">Main ingredients</label>
+                <p id="ingredients-hint" class="hint">Separate each ingredient with a comma.</p>
+                <textarea name="ingredients" id="ingredients" rows="3" required aria-describedby="ingredients-hint"></textarea>
+            </div>
+            <div class="form-field">
+                <label for="description">Short description (optional)</label>
+                <textarea name="description" id="description" rows="4"></textarea>
+            </div>
+            <fieldset>
+                <legend>About you</legend>
+                <div class="form-field">
+                    <label for="your-name">Your name</label>
+                    <input type="text" id="your-name" name="yourName" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input type="text" id="email" name="email" autocomplete="email" required>
+                </div>
+            </fieldset>
+            <button type="submit" class="button">Send Suggestion</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Naija Kitchen | Igbaji Divine</p>
+        <p><a href="attributions.html">Attributions</a> | <a href="#">Video</a></p>
+    </footer>
+</body>
+</html>
