@@ -4,7 +4,7 @@ const featuredIds = [2, 8, 12];
 function createFeaturedCard(dish){
     return `
         <article class="dish-card">
-            <img src="images/${dish.image}" alt="${dish.name}" width="400" height="300" loading="lazy">
+            <img src="images/${dish.image}" alt="Photo of ${dish.name}" width="400" height="300" loading="lazy">
             <h3>${dish.name}</h3>
             <p>Region: ${dish.region}</p>
             <p>Category: ${dish.category}</p>
