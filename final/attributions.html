@@ -18,12 +18,23 @@
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="icon" href="images/favicon-final.ico">
     <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
 </head>
 <body>
     <header>
-        <h1>Attributions</h1>
+        <a href="index.html" class="site-name">Naija Kitchen</a>
+        <button id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">&#9776;</button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="submit.html">Submit</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
+        <h1>Attributions</h1>
         <p><a href="index.html">Back to Naija Kitchen</a></p>
         <h2>Images</h2>
         <ul>
